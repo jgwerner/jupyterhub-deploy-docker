@@ -2,6 +2,7 @@
 # Distributed under the terms of the Modified BSD License.
 
 # Configuration file for JupyterHub
+import internal.session
 import os
 
 c = get_config()
